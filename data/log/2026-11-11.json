@@ -18,9 +18,10 @@
       "name": "Отжимания на брусьях (основные)",
       "plan": "5×8",
       "planWeight": "свой вес",
-      "weight": "свой вес",
+      "weight": "+8 кг",
       "reps": [
-        15
+        8,
+        8
       ],
       "note": ""
     },
@@ -79,9 +80,9 @@
   "game": {
     "monster": "Гоблин-лучник",
     "hp": 1512,
-    "dealt": 72,
-    "overkill": 63,
+    "dealt": 144,
+    "overkill": 12,
     "killed": false
   },
-  "updatedAt": 1797518414927
+  "updatedAt": 1797518432398
 }
