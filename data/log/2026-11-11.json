@@ -22,7 +22,7 @@
       "reps": [
         8,
         8,
-        8
+        7
       ],
       "note": "15, 10,"
     },
@@ -81,9 +81,9 @@
   "game": {
     "monster": "Гоблин-лучник",
     "hp": 1512,
-    "dealt": 216,
-    "overkill": 18,
+    "dealt": 212,
+    "overkill": 12,
     "killed": false
   },
-  "updatedAt": 1797518795629
+  "updatedAt": 1797518837096
 }
