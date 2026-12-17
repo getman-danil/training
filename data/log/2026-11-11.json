@@ -39,7 +39,7 @@
         10,
         10
       ],
-      "note": "10, 10,"
+      "note": "10, 10, 10"
     },
     {
       "type": "ex",
@@ -91,5 +91,5 @@
     "overkill": 12,
     "killed": false
   },
-  "updatedAt": 1797519959824
+  "updatedAt": 1797520040403
 }
