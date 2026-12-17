@@ -21,9 +21,10 @@
       "weight": "+8 кг",
       "reps": [
         8,
+        8,
         8
       ],
-      "note": ""
+      "note": "15, 10,"
     },
     {
       "type": "ex",
@@ -80,9 +81,9 @@
   "game": {
     "monster": "Гоблин-лучник",
     "hp": 1512,
-    "dealt": 144,
-    "overkill": 12,
+    "dealt": 216,
+    "overkill": 18,
     "killed": false
   },
-  "updatedAt": 1797518647838
+  "updatedAt": 1797518795629
 }
