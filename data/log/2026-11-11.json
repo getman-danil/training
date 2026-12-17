@@ -35,9 +35,11 @@
       "planWeight": "16 кг",
       "weight": "16 кг",
       "reps": [
+        10,
+        10,
         10
       ],
-      "note": ""
+      "note": "10, 10,"
     },
     {
       "type": "ex",
@@ -85,9 +87,9 @@
   "game": {
     "monster": "Гоблин-лучник",
     "hp": 1512,
-    "dealt": 411,
+    "dealt": 555,
     "overkill": 12,
     "killed": false
   },
-  "updatedAt": 1797519451858
+  "updatedAt": 1797519959824
 }
